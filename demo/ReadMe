@@ -1,0 +1,9 @@
+APPLOGGER SINGLETON PROJECTGet:	http://localhost:8080/users/Aanchal
+
+
+[APP-LOG] Fetching user: Aanchal
+User details for Aanchal
+
+POST:	http://localhost:8080/users/Aanchal
+[APP-LOG] Adding user: Aanchal
+User Aanchal added successfully!
