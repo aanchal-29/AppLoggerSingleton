@@ -1,0 +1,5 @@
+package com.myApplication.exception;
+
+public class GlobalExceptionHandler {
+
+}

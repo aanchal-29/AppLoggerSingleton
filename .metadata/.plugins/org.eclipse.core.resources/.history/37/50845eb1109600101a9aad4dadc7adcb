@@ -1,0 +1,5 @@
+package com.myApplication.entity;
+
+public class Entity {
+
+}

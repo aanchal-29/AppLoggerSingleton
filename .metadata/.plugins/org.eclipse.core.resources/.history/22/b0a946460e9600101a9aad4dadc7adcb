@@ -1,0 +1,7 @@
+package com.myApplication;
+
+public class Snippet {
+	public static void main(String[] args) {
+		package com.start.controller;	}
+}
+

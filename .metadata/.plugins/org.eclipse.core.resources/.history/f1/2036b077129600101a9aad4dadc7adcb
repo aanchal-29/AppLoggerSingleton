@@ -1,0 +1,5 @@
+package com.myApplication.service;
+
+public class UserService {
+
+}
